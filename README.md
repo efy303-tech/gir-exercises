@@ -1,1 +1,1 @@
-# gir-exercises
+# git-exercises
